@@ -1,348 +1,443 @@
 {
-  "series": "untold_egypt",
-  "next_id": "T19",
-  "topics": [
+ "series": "untold_egypt",
+ "next_id": "T19",
+ "topics": [
+  {
+   "id": "T04",
+   "title_en": "Writing school: how a village boy learned to be a scribe",
+   "angle": "Practice ostraca, the Kemyt school text, and what a trainee's mistakes look like on the sherd",
+   "anchor": "Museo Egizio ostraca catalogued as 'probably a school exercise'; ostracon with extracts from the Kemyt",
+   "status": "published",
+   "used": true,
+   "note": "Being produced by the first run on 11 Dec; not to be picked up again by the pipeline.",
+   "video_id": "6iMz4_5EfGw",
+   "published_at": "2026-12-11T03:10:51Z"
+  },
+  {
+   "id": "T05",
+   "title_en": "The house on the west bank: mudbrick, one room, and a roof you slept on",
+   "angle": "Deir el-Medina houses as excavated: room, cellar, roof terrace",
+   "anchor": "Deir el-Medina excavation record (Bruyère); site description",
+   "status": "published",
+   "used": true,
+   "video_id": "3Hv_Rb1qdSY",
+   "published_at": "2026-12-11T01:09:04Z"
+  },
+  {
+   "id": "T06",
+   "title_en": "Water: who carried it, and how far",
+   "angle": "The village well, the water carrier, and water as a ration item",
+   "anchor": "Deir el-Medina ration lists (water is a listed issue)",
+   "status": "published",
+   "used": true,
+   "video_id": "d-LWSAxAYPo",
+   "published_at": "2026-12-11T02:27:06Z"
+  },
+  {
+   "id": "T07",
+   "title_en": "The laundry list: linen, natron and a washerman",
+   "angle": "Clothing in the village and who washed it",
+   "anchor": "Deir el-Medina laundry accounts on ostraca",
+   "status": "published",
+   "used": true,
+   "video_id": "PmmeC7OmRKs",
+   "published_at": "2026-12-11T04:36:34Z"
+  },
+  {
+   "id": "T08",
+   "title_en": "Fish, dried and salted",
+   "angle": "Fish in the ration and in the diet, from Nile species to the dried fish in the lists",
+   "anchor": "Deir el-Medina ration lists; dietary studies",
+   "status": "published",
+   "used": true,
+   "video_id": "JGIBsv2S1QQ",
+   "published_at": "2026-12-11T04:39:05Z"
+  },
+  {
+   "id": "T09",
+   "title_en": "The scorpion and the healer",
+   "angle": "Scorpion stings, the healer's remedies, and the cippi people used",
+   "anchor": "Absence register entries; Metternich stela / cippus of Horus",
+   "status": "deferred",
+   "used": true,
+   "note": "Deferred 11 Dec: the channel had four videos from one village in a row. Kept for later, not skipped."
+  },
+  {
+   "id": "T10",
+   "title_en": "A letter on a sherd",
+   "angle": "The village's letters: what people wrote to each other on broken pottery",
+   "anchor": "Deir el-Medina ostraca letters (e.g. the 'letter to the dead')",
+   "status": "deferred",
+   "used": true,
+   "note": "Deferred 11 Dec: the channel had four videos from one village in a row. Kept for later, not skipped."
+  },
+  {
+   "id": "T11",
+   "title_en": "The tools: a copper chisel and a whetstone",
+   "angle": "What the tomb cutters actually worked with, and what the state issued them",
+   "anchor": "Deir el-Medina tool issues in the ration/issue lists",
+   "status": "deferred",
+   "used": true,
+   "note": "Deferred 11 Dec: the channel had four videos from one village in a row. Kept for later, not skipped."
+  },
+  {
+   "id": "T12",
+   "title_en": "Donkeys: the village's transport",
+   "angle": "Donkeys, loads, and the men who drove them",
+   "anchor": "Deir el-Medina accounts mentioning donkeys and their hire",
+   "status": "deferred",
+   "used": true,
+   "note": "Deferred 11 Dec: the channel had four videos from one village in a row. Kept for later, not skipped."
+  },
+  {
+   "id": "T13",
+   "title_en": "Amulets at home",
+   "angle": "Personal religion in a workman's house, not a temple",
+   "anchor": "Deir el-Medina domestic finds; amulets in museum collections",
+   "status": "deferred",
+   "used": true,
+   "note": "Deferred 11 Dec: the channel had four videos from one village in a row. Kept for later, not skipped."
+  },
+  {
+   "id": "T14",
+   "title_en": "What a day's work was worth in copper",
+   "angle": "Grain wages converted into deben, and what that bought",
+   "anchor": "Deir el-Medina price and wage ostraca",
+   "status": "deferred",
+   "used": true,
+   "note": "Deferred 11 Dec: the channel had four videos from one village in a row. Kept for later, not skipped."
+  },
+  {
+   "id": "T15",
+   "title_en": "The village that guarded its own tombs",
+   "angle": "The medjay and the guards of the necropolis, from the same papyri as the strike",
+   "anchor": "Strike Papyrus and the Tomb Robbery papyri",
+   "status": "deferred",
+   "used": true,
+   "note": "Deferred 11 Dec: the channel had four videos from one village in a row. Kept for later, not skipped."
+  },
+  {
+   "id": "T16",
+   "title_en": "Tutankhamun's dagger was made of metal that fell from the sky",
+   "article": "Tutankhamun's meteoric iron dagger",
+   "angle": "An iron blade in a bronze-age tomb, and what the nickel in it gave away",
+   "anchor": "Iron dagger from KV62, Egyptian Museum, Cairo",
+   "status": "published",
+   "used": true,
+   "video_id": "9BOnVl6_5v4",
+   "published_at": "2026-12-11T04:57:24Z"
+  },
+  {
+   "id": "T17",
+   "title_en": "Why ancient Egyptians kept cats in the house",
+   "article": "Cats in ancient Egypt",
+   "angle": "Cats in household and temple life, from the earliest scenes to the Late Period",
+   "anchor": "Cat scenes and cat mummies",
+   "status": "published",
+   "used": true,
+   "video_id": "YkIb5UWelRE",
+   "published_at": "2026-12-11T23:57:12Z"
+  },
+  {
+   "id": "T18",
+   "title_en": "How the Great Pyramid was actually built",
+   "article": "Great Pyramid of Giza",
+   "angle": "The blocks, the numbers, and what the construction records say",
+   "anchor": "Great Pyramid of Giza, 2.3 million blocks",
+   "status": "published",
+   "used": true,
+   "hook": {
+    "spoken": "At completion the Great Pyramid was cased entirely in white limestone. What you see today is the core underneath.",
+    "claims": [
+     {
+      "statement": "At completion the Great Pyramid was cased entirely in white limestone.",
+      "quote": "At completion, the Great Pyramid was cased entirely in white limestone."
+     },
+     {
+      "statement": "What is seen today is the underlying core structure.",
+      "quote": "what is seen today is the underlying core structure"
+     }
+    ],
+    "onscreen": "Cased in white limestone",
+    "image_query": "Great Pyramid casing stones limestone"
+   },
+   "pinned_images": [
     {
-      "id": "T04",
-      "title_en": "Writing school: how a village boy learned to be a scribe",
-      "angle": "Practice ostraca, the Kemyt school text, and what a trainee's mistakes look like on the sherd",
-      "anchor": "Museo Egizio ostraca catalogued as 'probably a school exercise'; ostracon with extracts from the Kemyt",
-      "status": "published",
-      "used": true,
-      "note": "Being produced by the first run on 11 Dec; not to be picked up again by the pipeline.",
-      "video_id": "6iMz4_5EfGw",
-      "published_at": "2026-12-11T03:10:51Z"
+     "match": "cased entirely in white limestone",
+     "file": "File:The Great Pyramids of Giza in Egypt.jpg"
     },
     {
-      "id": "T05",
-      "title_en": "The house on the west bank: mudbrick, one room, and a roof you slept on",
-      "angle": "Deir el-Medina houses as excavated: room, cellar, roof terrace",
-      "anchor": "Deir el-Medina excavation record (Bruyère); site description",
-      "status": "published",
-      "used": true,
-      "video_id": "3Hv_Rb1qdSY",
-      "published_at": "2026-12-11T01:09:04Z"
+     "match": "predates the custom of inscribing",
+     "file": "File:The Great Pyramid of Giza from southeast corner.JPG"
     },
     {
-      "id": "T06",
-      "title_en": "Water: who carried it, and how far",
-      "angle": "The village well, the water carrier, and water as a ration item",
-      "anchor": "Deir el-Medina ration lists (water is a listed issue)",
-      "status": "published",
-      "used": true,
-      "video_id": "d-LWSAxAYPo",
-      "published_at": "2026-12-11T02:27:06Z"
+     "match": "2.3 million large blocks",
+     "file": "File:KhufuPyramidCasingStone-BritishMuseum-August19-08.jpg"
     },
     {
-      "id": "T07",
-      "title_en": "The laundry list: linen, natron and a washerman",
-      "angle": "Clothing in the village and who washed it",
-      "anchor": "Deir el-Medina laundry accounts on ostraca",
-      "status": "published",
-      "used": true,
-      "video_id": "PmmeC7OmRKs",
-      "published_at": "2026-12-11T04:36:34Z"
+     "match": "5.5 million tonnes",
+     "file": "File:Pillar and floor slab of the pyramid temple of Khufu.jpg"
     },
     {
-      "id": "T08",
-      "title_en": "Fish, dried and salted",
-      "angle": "Fish in the ration and in the diet, from Nile species to the dried fish in the lists",
-      "anchor": "Deir el-Medina ration lists; dietary studies",
-      "status": "published",
-      "used": true,
-      "video_id": "JGIBsv2S1QQ",
-      "published_at": "2026-12-11T04:39:05Z"
+     "match": "mortar",
+     "file": "File:Great Pyramid (Pyramid of Cheops Khufu), Giza, GG, EGY (47902738551).jpg"
     },
     {
-      "id": "T09",
-      "title_en": "The scorpion and the healer",
-      "angle": "Scorpion stings, the healer's remedies, and the cippi people used",
-      "anchor": "Absence register entries; Metternich stela / cippus of Horus",
-      "status": "deferred",
-      "used": true,
-      "note": "Deferred 11 Dec: the channel had four videos from one village in a row. Kept for later, not skipped."
+     "match": "146.6 metres",
+     "file": "File:Giza Plateau (2427487689).jpg"
     },
     {
-      "id": "T10",
-      "title_en": "A letter on a sherd",
-      "angle": "The village's letters: what people wrote to each other on broken pottery",
-      "anchor": "Deir el-Medina ostraca letters (e.g. the 'letter to the dead')",
-      "status": "deferred",
-      "used": true,
-      "note": "Deferred 11 Dec: the channel had four videos from one village in a row. Kept for later, not skipped."
-    },
-    {
-      "id": "T11",
-      "title_en": "The tools: a copper chisel and a whetstone",
-      "angle": "What the tomb cutters actually worked with, and what the state issued them",
-      "anchor": "Deir el-Medina tool issues in the ration/issue lists",
-      "status": "deferred",
-      "used": true,
-      "note": "Deferred 11 Dec: the channel had four videos from one village in a row. Kept for later, not skipped."
-    },
-    {
-      "id": "T12",
-      "title_en": "Donkeys: the village's transport",
-      "angle": "Donkeys, loads, and the men who drove them",
-      "anchor": "Deir el-Medina accounts mentioning donkeys and their hire",
-      "status": "deferred",
-      "used": true,
-      "note": "Deferred 11 Dec: the channel had four videos from one village in a row. Kept for later, not skipped."
-    },
-    {
-      "id": "T13",
-      "title_en": "Amulets at home",
-      "angle": "Personal religion in a workman's house, not a temple",
-      "anchor": "Deir el-Medina domestic finds; amulets in museum collections",
-      "status": "deferred",
-      "used": true,
-      "note": "Deferred 11 Dec: the channel had four videos from one village in a row. Kept for later, not skipped."
-    },
-    {
-      "id": "T14",
-      "title_en": "What a day's work was worth in copper",
-      "angle": "Grain wages converted into deben, and what that bought",
-      "anchor": "Deir el-Medina price and wage ostraca",
-      "status": "deferred",
-      "used": true,
-      "note": "Deferred 11 Dec: the channel had four videos from one village in a row. Kept for later, not skipped."
-    },
-    {
-      "id": "T15",
-      "title_en": "The village that guarded its own tombs",
-      "angle": "The medjay and the guards of the necropolis, from the same papyri as the strike",
-      "anchor": "Strike Papyrus and the Tomb Robbery papyri",
-      "status": "deferred",
-      "used": true,
-      "note": "Deferred 11 Dec: the channel had four videos from one village in a row. Kept for later, not skipped."
-    },
-    {
-      "id": "T16",
-      "title_en": "Tutankhamun's dagger was made of metal that fell from the sky",
-      "article": "Tutankhamun's meteoric iron dagger",
-      "angle": "An iron blade in a bronze-age tomb, and what the nickel in it gave away",
-      "anchor": "Iron dagger from KV62, Egyptian Museum, Cairo",
-      "status": "published",
-      "used": true,
-      "video_id": "9BOnVl6_5v4",
-      "published_at": "2026-12-11T04:57:24Z"
-    },
-    {
-      "id": "T17",
-      "title_en": "Why ancient Egyptians kept cats in the house",
-      "article": "Cats in ancient Egypt",
-      "angle": "Cats in household and temple life, from the earliest scenes to the Late Period",
-      "anchor": "Cat scenes and cat mummies",
-      "status": "published",
-      "used": true,
-      "video_id": "YkIb5UWelRE",
-      "published_at": "2026-12-11T23:57:12Z"
-    },
-    {
-      "id": "T18",
-      "title_en": "How the Great Pyramid was actually built",
-      "article": "Great Pyramid of Giza",
-      "angle": "The blocks, the numbers, and what the construction records say",
-      "anchor": "Great Pyramid of Giza, 2.3 million blocks",
-      "status": "published",
-      "used": true,
-      "hook": {
-        "spoken": "At completion the Great Pyramid was cased entirely in white limestone. What you see today is the core underneath.",
-        "claims": [
-          {
-            "statement": "At completion the Great Pyramid was cased entirely in white limestone.",
-            "quote": "At completion, the Great Pyramid was cased entirely in white limestone."
-          },
-          {
-            "statement": "What is seen today is the underlying core structure.",
-            "quote": "what is seen today is the underlying core structure"
-          }
-        ],
-        "onscreen": "Cased in white limestone",
-        "image_query": "Great Pyramid casing stones limestone"
-      },
-      "pinned_images": [
-        {
-          "match": "cased entirely in white limestone",
-          "file": "File:The Great Pyramids of Giza in Egypt.jpg"
-        },
-        {
-          "match": "predates the custom of inscribing",
-          "file": "File:The Great Pyramid of Giza from southeast corner.JPG"
-        },
-        {
-          "match": "2.3 million large blocks",
-          "file": "File:KhufuPyramidCasingStone-BritishMuseum-August19-08.jpg"
-        },
-        {
-          "match": "5.5 million tonnes",
-          "file": "File:Pillar and floor slab of the pyramid temple of Khufu.jpg"
-        },
-        {
-          "match": "mortar",
-          "file": "File:Great Pyramid (Pyramid of Cheops Khufu), Giza, GG, EGY (47902738551).jpg"
-        },
-        {
-          "match": "146.6 metres",
-          "file": "File:Giza Plateau (2427487689).jpg"
-        },
-        {
-          "match": "king's chamber",
-          "file": "File:Pyramid of Cheops - side.jpg"
-        }
-      ],
-      "fixed_script": {
-        "title": "How the Great Pyramid was built",
-        "shots": [
-          {
-            "narration": "At completion the Great Pyramid was cased entirely in white limestone. What you see today is the core underneath.",
-            "onscreen": "What you see today is the core",
-            "image_query": "Great Pyramid casing stones limestone",
-            "claims": [
-              {
-                "statement": "At completion the Great Pyramid was cased entirely in white limestone.",
-                "quote": "At completion, the Great Pyramid was cased entirely in white limestone.",
-                "source_url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
-              },
-              {
-                "statement": "What is seen today is the underlying core structure.",
-                "quote": "what is seen today is the underlying core structure",
-                "source_url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
-              }
-            ]
-          },
-          {
-            "narration": "Constructed around 2600 BC, the Great Pyramid predates the custom of inscribing pyramids with text by over 200 years.",
-            "onscreen": "Older than pyramid texts",
-            "image_query": "Great Pyramid of Giza",
-            "claims": [
-              {
-                "statement": "Constructed around 2600 BC, the Great Pyramid predates the custom of inscribing pyramids with text by over 200 years.",
-                "quote": "Constructed around 2600 BC, it predates the custom of inscribing pyramids with text by over 200 years.",
-                "source_url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
-              }
-            ]
-          },
-          {
-            "narration": "The Great Pyramid was built by quarrying an estimated 2.3 million large blocks, weighing 6 million tonnes in total.",
-            "onscreen": "2.3 million blocks",
-            "image_query": "Great Pyramid blocks Giza",
-            "claims": [
-              {
-                "statement": "The Great Pyramid was built by quarrying an estimated 2.3 million large blocks, weighing 6 million tonnes in total.",
-                "quote": "quarrying an estimated 2.3 million large blocks, weighing 6 million tonnes in total",
-                "source_url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
-              }
-            ]
-          },
-          {
-            "narration": "Approximately 5.5 million tonnes of limestone, 8,000 tonnes of granite, and 500,000 tonnes of mortar were used in the construction.",
-            "onscreen": "5.5 million tonnes",
-            "image_query": "granite blocks pyramid temple Khufu",
-            "claims": [
-              {
-                "statement": "Approximately 5.5 million tonnes of limestone, 8,000 tonnes of granite, and 500,000 tonnes of mortar were used in the construction.",
-                "quote": "Approximately 5.5 million tonnes of limestone, 8,000 tonnes of granite, and 500,000 tonnes of mortar were used in the construction.",
-                "source_url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
-              }
-            ]
-          },
-          {
-            "narration": "The mortar was chemically analyzed and contains organic inclusions, mostly charcoal, samples of which were radiocarbon dated to 2871 to 2604 BC.",
-            "onscreen": "Radiocarbon dated mortar",
-            "image_query": "Great Pyramid casing joints mortar",
-            "claims": [
-              {
-                "statement": "The mortar was chemically analyzed and contains organic inclusions, mostly charcoal, samples of which were radiocarbon dated to 2871-2604 BC.",
-                "quote": "The mortar was chemically analyzed and contains organic inclusions (mostly charcoal), samples of which were radiocarbon dated to 2871-2604 BC.",
-                "source_url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
-              }
-            ]
-          },
-          {
-            "narration": "Initially standing at 146.6 metres, the Great Pyramid was the world's tallest human-made structure for more than 3,700 years.",
-            "onscreen": "Tallest for 3,700 years",
-            "image_query": "Great Pyramid Giza plateau",
-            "claims": [
-              {
-                "statement": "Initially standing at 146.6 metres, the Great Pyramid was the world's tallest human-made structure for more than 3,700 years.",
-                "quote": "Initially standing at 146.6 metres (481 feet), the Great Pyramid was the world's tallest human-made structure for more than 3,700 years",
-                "source_url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
-              }
-            ]
-          },
-          {
-            "narration": "The largest blocks, weighing 25 to 80 tonnes, form the ceilings of the King's chamber and the relieving chambers above it.",
-            "onscreen": "25 to 80 tonnes per block",
-            "image_query": "King's Chamber Great Pyramid",
-            "claims": [
-              {
-                "statement": "The largest blocks, weighing 25 to 80 tonnes, form the ceilings of the King's chamber and the relieving chambers above it.",
-                "quote": "The largest, weighing 25 to 80 tonnes, form the ceilings of the \"King's chamber\" and the \"relieving chambers\" above it",
-                "source_url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
-              }
-            ]
-          }
-        ]
-      },
-      "clips": [
-        {
-          "match": "2.3 million large blocks",
-          "file": "assets/clips/t18/clip1.mp4",
-          "seconds": 0,
-          "start": 0
-        },
-        {
-          "match": "5.5 million tonnes",
-          "file": "assets/clips/t18/clip2.mp4",
-          "seconds": 0,
-          "start": 1.5
-        },
-        {
-          "match": "146.6 metres",
-          "file": "assets/clips/t18/clip3.mp4",
-          "seconds": 6.0,
-          "start": 0
-        }
-      ],
-      "video_id": "-X1XlpW24Kg",
-      "published_at": "2026-12-12T15:57:00Z"
-    },
-    {
-      "id": "T19",
-      "title_en": "Hieroglyphs: how the signs were read",
-      "article": "Egyptian hieroglyphs",
-      "angle": "How the script worked and when people stopped reading it",
-      "anchor": "Egyptian hieroglyphs, Naqada III",
-      "status": "queued",
-      "used": false
-    },
-    {
-      "id": "T20",
-      "title_en": "What an Egyptian doctor actually did",
-      "article": "Ancient Egyptian medicine",
-      "angle": "The papyri, the treatments written in them, and the diagnosis",
-      "anchor": "Kahun Gynaecological Papyrus, Ebers Papyrus",
-      "status": "queued",
-      "used": false
-    },
-    {
-      "id": "T21",
-      "title_en": "Anubis, the god who weighed the heart",
-      "article": "Anubis",
-      "angle": "The jackal god's job and how his image changed",
-      "anchor": "Anubis, depictions from the Old Kingdom to the Ptolemaic period",
-      "status": "queued",
-      "used": false
-    },
-    {
-      "id": "T22",
-      "title_en": "What was on an Egyptian worker's table",
-      "article": "Ancient Egyptian cuisine",
-      "angle": "Bread, beer, birds and what the sources actually record about eating",
-      "anchor": "Ancient Egyptian cuisine, gavage from 2500 BC",
-      "status": "queued",
-      "used": false
+     "match": "king's chamber",
+     "file": "File:Pyramid of Cheops - side.jpg"
     }
-  ]
+   ],
+   "fixed_script": {
+    "title": "How the Great Pyramid was built",
+    "shots": [
+     {
+      "narration": "At completion the Great Pyramid was cased entirely in white limestone. What you see today is the core underneath.",
+      "onscreen": "What you see today is the core",
+      "image_query": "Great Pyramid casing stones limestone",
+      "claims": [
+       {
+        "statement": "At completion the Great Pyramid was cased entirely in white limestone.",
+        "quote": "At completion, the Great Pyramid was cased entirely in white limestone.",
+        "source_url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+       },
+       {
+        "statement": "What is seen today is the underlying core structure.",
+        "quote": "what is seen today is the underlying core structure",
+        "source_url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+       }
+      ]
+     },
+     {
+      "narration": "Constructed around 2600 BC, the Great Pyramid predates the custom of inscribing pyramids with text by over 200 years.",
+      "onscreen": "Older than pyramid texts",
+      "image_query": "Great Pyramid of Giza",
+      "claims": [
+       {
+        "statement": "Constructed around 2600 BC, the Great Pyramid predates the custom of inscribing pyramids with text by over 200 years.",
+        "quote": "Constructed around 2600 BC, it predates the custom of inscribing pyramids with text by over 200 years.",
+        "source_url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+       }
+      ]
+     },
+     {
+      "narration": "The Great Pyramid was built by quarrying an estimated 2.3 million large blocks, weighing 6 million tonnes in total.",
+      "onscreen": "2.3 million blocks",
+      "image_query": "Great Pyramid blocks Giza",
+      "claims": [
+       {
+        "statement": "The Great Pyramid was built by quarrying an estimated 2.3 million large blocks, weighing 6 million tonnes in total.",
+        "quote": "quarrying an estimated 2.3 million large blocks, weighing 6 million tonnes in total",
+        "source_url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+       }
+      ]
+     },
+     {
+      "narration": "Approximately 5.5 million tonnes of limestone, 8,000 tonnes of granite, and 500,000 tonnes of mortar were used in the construction.",
+      "onscreen": "5.5 million tonnes",
+      "image_query": "granite blocks pyramid temple Khufu",
+      "claims": [
+       {
+        "statement": "Approximately 5.5 million tonnes of limestone, 8,000 tonnes of granite, and 500,000 tonnes of mortar were used in the construction.",
+        "quote": "Approximately 5.5 million tonnes of limestone, 8,000 tonnes of granite, and 500,000 tonnes of mortar were used in the construction.",
+        "source_url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+       }
+      ]
+     },
+     {
+      "narration": "The mortar was chemically analyzed and contains organic inclusions, mostly charcoal, samples of which were radiocarbon dated to 2871 to 2604 BC.",
+      "onscreen": "Radiocarbon dated mortar",
+      "image_query": "Great Pyramid casing joints mortar",
+      "claims": [
+       {
+        "statement": "The mortar was chemically analyzed and contains organic inclusions, mostly charcoal, samples of which were radiocarbon dated to 2871-2604 BC.",
+        "quote": "The mortar was chemically analyzed and contains organic inclusions (mostly charcoal), samples of which were radiocarbon dated to 2871-2604 BC.",
+        "source_url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+       }
+      ]
+     },
+     {
+      "narration": "Initially standing at 146.6 metres, the Great Pyramid was the world's tallest human-made structure for more than 3,700 years.",
+      "onscreen": "Tallest for 3,700 years",
+      "image_query": "Great Pyramid Giza plateau",
+      "claims": [
+       {
+        "statement": "Initially standing at 146.6 metres, the Great Pyramid was the world's tallest human-made structure for more than 3,700 years.",
+        "quote": "Initially standing at 146.6 metres (481 feet), the Great Pyramid was the world's tallest human-made structure for more than 3,700 years",
+        "source_url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+       }
+      ]
+     },
+     {
+      "narration": "The largest blocks, weighing 25 to 80 tonnes, form the ceilings of the King's chamber and the relieving chambers above it.",
+      "onscreen": "25 to 80 tonnes per block",
+      "image_query": "King's Chamber Great Pyramid",
+      "claims": [
+       {
+        "statement": "The largest blocks, weighing 25 to 80 tonnes, form the ceilings of the King's chamber and the relieving chambers above it.",
+        "quote": "The largest, weighing 25 to 80 tonnes, form the ceilings of the \"King's chamber\" and the \"relieving chambers\" above it",
+        "source_url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+       }
+      ]
+     }
+    ]
+   },
+   "clips": [
+    {
+     "match": "2.3 million large blocks",
+     "file": "assets/clips/t18/clip1.mp4",
+     "seconds": 0,
+     "start": 0
+    },
+    {
+     "match": "5.5 million tonnes",
+     "file": "assets/clips/t18/clip2.mp4",
+     "seconds": 0,
+     "start": 1.5
+    },
+    {
+     "match": "146.6 metres",
+     "file": "assets/clips/t18/clip3.mp4",
+     "seconds": 6.0,
+     "start": 0
+    }
+   ],
+   "video_id": "-X1XlpW24Kg",
+   "published_at": "2026-12-12T15:57:00Z"
+  },
+  {
+   "id": "T19",
+   "title_en": "Hieroglyphs: how the signs were read",
+   "article": "Egyptian hieroglyphs",
+   "angle": "How the script worked and when people stopped reading it",
+   "anchor": "Egyptian hieroglyphs, Naqada III",
+   "status": "queued",
+   "used": false,
+   "fixed_script": {
+    "title": "Hieroglyphs were not pictures of words",
+    "shots": [
+     {
+      "narration": "Hieroglyphs are not a picture book. Most of the signs are sounds.",
+      "onscreen": "Signs are sounds",
+      "image_query": "Egyptian hieroglyphs temple wall",
+      "claims": [
+       {
+        "statement": "Most hieroglyphic signs are phonograms, read by sound and not by what they look like.",
+        "quote": "Most non-determinative hieroglyphic signs are phonograms, whose meaning is determined by pronunciation, independent of visual characteristics.",
+        "source_url": "https://en.wikipedia.org/wiki/Egyptian_hieroglyphs"
+       }
+      ]
+     },
+     {
+      "narration": "It works like a rebus. A picture of an eye can stand for the word I.",
+      "onscreen": "A rebus, not a picture",
+      "image_query": "Eye of Horus wedjat amulet",
+      "claims": [
+       {
+        "statement": "A picture of an eye can stand for the word eye and also for the pronoun I.",
+        "quote": "This follows the rebus principle where, for example, in English, the picture of an eye could stand not only for the word eye but also for the pronoun I.",
+        "source_url": "https://en.wikipedia.org/wiki/Egyptian_hieroglyphs"
+       }
+      ]
+     },
+     {
+      "narration": "Twenty-four signs stand for single consonants, the way letters do.",
+      "onscreen": "24 consonants",
+      "image_query": "hieroglyphs Karnak relief carving",
+      "claims": [
+       {
+        "statement": "Twenty-four uniliteral signs make up the alphabetic elements.",
+        "quote": "Twenty-four uniliteral signs make up the alphabetic elements.",
+        "source_url": "https://en.wikipedia.org/wiki/Egyptian_hieroglyphs"
+       }
+      ]
+     },
+     {
+      "narration": "Vowels were simply not written, so some call the script an alphabet without vowels.",
+      "onscreen": "No vowels written",
+      "image_query": "hieroglyphic text column temple wall",
+      "claims": [
+       {
+        "statement": "Hieroglyphic writing does not normally indicate vowels, and some label it an abjad, an alphabet without vowels.",
+        "quote": "Egyptian hieroglyphic writing does not normally indicate vowels, unlike cuneiform, and for that reason has been labelled by some as an abjad, i.e., an alphabet without vowels.",
+        "source_url": "https://en.wikipedia.org/wiki/Egyptian_hieroglyphs"
+       }
+      ]
+     },
+     {
+      "narration": "One sign can do three jobs: a sound, a whole word, or a clue to what the word means.",
+      "onscreen": "One sign, three jobs",
+      "image_query": "Egyptian hieroglyph determinative relief",
+      "claims": [
+       {
+        "statement": "The same sign can be read as a phonogram, a logogram, or an ideogram depending on context.",
+        "quote": "the same sign can, according to context, be interpreted in diverse ways: as a phonogram (phonetic reading), as a logogram, or as an ideogram (semagram; \"determinative\") (semantic reading).",
+        "source_url": "https://en.wikipedia.org/wiki/Egyptian_hieroglyphs"
+       }
+      ]
+     },
+     {
+      "narration": "In the fifth century the pagan temples closed, and the last fluent readers went with them.",
+      "onscreen": "The readers died out",
+      "image_query": "Philae temple hieroglyphs Egypt",
+      "claims": [
+       {
+        "statement": "During the 5th century, the permanent closing of pagan temples across Roman Egypt caused the loss of fluent readers and writers of hieroglyphs.",
+        "quote": "During the 5th century, the permanent closing of pagan temples across Roman Egypt resulted in the loss of fluent readers and writers (called scribes) in hieroglyphs.",
+        "source_url": "https://en.wikipedia.org/wiki/Egyptian_hieroglyphs"
+       }
+      ]
+     },
+     {
+      "narration": "Then a stone carrying one text in three scripts let Champollion read it all, in the 1820s.",
+      "onscreen": "Champollion, 1820s",
+      "image_query": "Rosetta Stone British Museum",
+      "claims": [
+       {
+        "statement": "The Rosetta Stone contains three parallel scripts: hieroglyphs, demotic, and the Greek alphabet.",
+        "quote": "The Rosetta Stone contains three parallel scriptshieroglyphs, demotic, and the Greek alphabet.",
+        "source_url": "https://en.wikipedia.org/wiki/Egyptian_hieroglyphs"
+       },
+       {
+        "statement": "The decipherment of hieroglyphic writing was accomplished in the 1820s by Jean-Francois Champollion, with the help of the Rosetta Stone.",
+        "quote": "The decipherment of hieroglyphic writing was finally accomplished in the 1820s by Jean-François Champollion, with the help of the Rosetta Stone.",
+        "source_url": "https://en.wikipedia.org/wiki/Egyptian_hieroglyphs"
+       }
+      ]
+     }
+    ]
+   },
+   "note": "Frozen script written 13 Dec: the generated one opened with a broken sentence and read like an encyclopaedia dump. Signs are sounds, one idea, every claim quoted from the article."
+  },
+  {
+   "id": "T20",
+   "title_en": "What an Egyptian doctor actually did",
+   "article": "Ancient Egyptian medicine",
+   "angle": "The papyri, the treatments written in them, and the diagnosis",
+   "anchor": "Kahun Gynaecological Papyrus, Ebers Papyrus",
+   "status": "queued",
+   "used": false
+  },
+  {
+   "id": "T21",
+   "title_en": "Anubis, the god who weighed the heart",
+   "article": "Anubis",
+   "angle": "The jackal god's job and how his image changed",
+   "anchor": "Anubis, depictions from the Old Kingdom to the Ptolemaic period",
+   "status": "queued",
+   "used": false
+  },
+  {
+   "id": "T22",
+   "title_en": "What was on an Egyptian worker's table",
+   "article": "Ancient Egyptian cuisine",
+   "angle": "Bread, beer, birds and what the sources actually record about eating",
+   "anchor": "Ancient Egyptian cuisine, gavage from 2500 BC",
+   "status": "queued",
+   "used": false
+  }
+ ]
 }
