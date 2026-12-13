@@ -222,11 +222,21 @@ def concat(paths, out_path):
     return out_path
 
 
-def mux(video, audio, out_path, fps=24, gain_db=-1.5):
+def mux(video, audio, out_path, fps=24, gain_db=-1.5, max_bytes=None):
+    seconds = max(duration(video), 1.0)
+    video_kbps = 2400
+    if max_bytes:
+        # A long script makes a long file, and the upload endpoint refuses
+        # anything over the channel's byte limit. Fit the encode to the limit
+        # instead of building the whole video and then failing on its size.
+        kbps = max_bytes * 8 * 0.97 / seconds / 1000.0 - 128.0
+        video_kbps = int(max(900, min(2400, kbps)))
     _run(["ffmpeg", "-y", "-i", str(video), "-i", str(audio),
           "-af", "loudnorm=I=-16:TP=-1.5:LRA=11,volume=%.1fdB" % gain_db,
-          "-c:v", "libx264", "-preset", "veryfast", "-b:v", "2400k",
-          "-maxrate", "3000k", "-bufsize", "6000k", "-pix_fmt", "yuv420p", "-r", str(fps),
+          "-c:v", "libx264", "-preset", "veryfast", "-b:v", "%dk" % video_kbps,
+          "-maxrate", "%dk" % int(video_kbps * 1.25),
+          "-bufsize", "%dk" % int(video_kbps * 2.5),
+          "-pix_fmt", "yuv420p", "-r", str(fps),
           "-c:a", "aac", "-b:a", "128k", "-ac", "1", "-ar", "48000",
           "-shortest", "-movflags", "+faststart", str(out_path)])
     return out_path

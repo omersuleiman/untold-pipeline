@@ -286,11 +286,12 @@ def produce(cfg, topic, workdir, dry_run=False):
         videos.append(out)
     silent = render.concat(videos, workdir / "video.mp4")
     narration = render.concat(wavs, workdir / "narration.wav")
-    final = render.mux(silent, narration, workdir / "final.mp4", fps=cfg["format"].get("fps", 24))
+    limit = cfg["upload"].get("max_upload_bytes", 26214400)
+    final = render.mux(silent, narration, workdir / "final.mp4", fps=cfg["format"].get("fps", 24),
+                       max_bytes=limit)
     seconds = render.duration(final)
     size = final.stat().st_size
     log("built %s (%.1fs, %.1f MB)" % (final, seconds, size / 1e6))
-    limit = cfg["upload"].get("max_upload_bytes", 26214400)
     if size > limit:
         raise RuntimeError("final file is %.1f MB, over the %d byte limit" % (size / 1e6, limit))
 
